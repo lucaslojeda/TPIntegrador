@@ -1,4 +1,4 @@
-<script setup lang="ts">
+<!-- <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
 import TheWelcome from './components/TheWelcome.vue'
 </script>
@@ -44,4 +44,11 @@ header {
     flex-wrap: wrap;
   }
 }
-</style>
+</style> -->
+
+<template>
+  <div>
+    <h1>Estoy en App.vue</h1>
+    <router-view />
+  </div>
+</template>
